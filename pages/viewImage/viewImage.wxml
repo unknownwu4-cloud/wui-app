@@ -1,0 +1,22 @@
+<!--pages/viewImage/viewImage.wxml-->
+<view class="container">
+  <view class='background'>
+
+    <view class="weui-article">
+      <view class="weui-article__h1">第一级标题</view>
+      <view class="weui-article__section">
+        <view class="weui-article__h2">第二级标题</view>
+        <view class="weui-article__section">
+          <view class="weui-article__h3">{{title}}</view>
+          <view class="weui-article__p">
+            <image class="weui-article__img" src="{{imageURL}}" mode="aspectFit" />
+          </view>
+          <view class="weui-article__p">
+            {{desc}}
+          </view>
+        </view>
+      </view>
+    </view>
+
+  </view>
+</view>

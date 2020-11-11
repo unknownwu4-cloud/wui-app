@@ -1,0 +1,18 @@
+/**index.wxss**/
+.weui-panel {
+  background: transparent;
+}
+
+.weui-media-box__desc {
+  color: rgb(0, 34, 0);
+  font-weight: bold;
+}
+
+.weui-media-box__hd{
+  margin-top: 10px;
+  text-align: center;
+}
+
+.swiper-container{
+  min-height: 250px;
+}

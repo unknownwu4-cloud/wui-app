@@ -1,0 +1,64 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/page2/page2",
+    "pages/page3/page3",
+    "pages/page4/page4",
+    "pages/page5/page5",
+    "pages/logs/logs",
+    "pages/splash/splash",
+    "pages/viewImage/viewImage"
+  ],
+  "requiredBackgroundModes": ["audio", "location"],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#7FFFAA",
+    "navigationBarTitleText": "MyAPP",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#cdcdcd",
+    "selectedColor": "#000000",
+    "borderStyle": "black",
+    "backgroundColor": "#7FFFAA",
+    "list": [{
+        "pagePath": "pages/index/index",
+        "iconPath": "image/首页2.png",
+        "selectedIconPath": "image/首页.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/page2/page2",
+        "iconPath": "image/图片2.png",
+        "selectedIconPath": "image/图片.png",
+        "text": "图片"
+      },
+      {
+        "pagePath": "pages/page3/page3",
+        "iconPath": "image/语音2.png",
+        "selectedIconPath": "image/语音.png",
+        "text": "音频"
+      },
+      {
+        "pagePath": "pages/page4/page4",
+        "iconPath": "image/视频2.png",
+        "selectedIconPath": "image/视频.png",
+        "text": "视频"
+      },
+      {
+        "pagePath": "pages/page5/page5",
+        "iconPath": "image/我的2.png",
+        "selectedIconPath": "image/我的.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "useExtendedLib": {
+    "weui": true
+  },
+  "usingComponents": {
+    "mp-icon": "/components/icon/icon"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
