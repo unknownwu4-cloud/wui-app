@@ -1,0 +1,45 @@
+<view class="container">
+  <view class="profile-container">
+    <view class="profile-header">
+      <image class="profile-avatar" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/微信图片_20250516132206.jpg" mode="aspectFill"></image>
+      <view class="profile-name">吴冬萍</view>
+      <view class="profile-title">专业：智能科学与技术</view>
+    </view>
+
+    <view class="profile-info">
+      <view class="info-item">
+        <image class="info-icon" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/学号.png"></image>
+        <text>学号：20221060075</text>
+      </view>
+      <view class="info-item">
+        <image class="info-icon" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/学院.png"></image>
+        <text>学院：信息学院</text>
+      </view>
+      <view class="info-item">
+        <image class="info-icon" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/邮箱.png"></image>
+        <text>邮箱：15244688019@163.com</text>
+      </view>
+      <view class="info-item">
+        <image class="info-icon" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/电话.png"></image>
+        <text>电话：15244688019</text>
+      </view>
+    </view>
+
+    <view class="profile-motto">
+      <view class="motto-title">个人格言</view>
+      <view class="motto-content">山就在那里</view>
+    </view>
+
+    <view class="profile-skills">
+      <view class="skills-title">技能专长</view>
+      <view class="skills-list">
+        <view class="skill-item" wx:for="{{skills}}" wx:key="key">
+          <view class="skill-name">{{item.name}}</view>
+          <view class="skill-bar">
+            <view class="skill-level" style="width: {{item.level}}%"></view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

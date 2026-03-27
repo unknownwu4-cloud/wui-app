@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="page-title">实践经历</view>
+  
+  <view class="timeline">
+    <view class="timeline-item" wx:for="{{experiences}}" wx:key="id">
+      <view class="timeline-img">
+        <image src="{{item.image}}" mode="aspectFill"></image>
+      </view>
+      <view class="timeline-content">
+        <view class="timeline-date">{{item.date}}</view>
+        <view class="timeline-title">{{item.title}}</view>
+        <view class="timeline-desc">{{item.description}}</view>
+      </view>
+    </view>
+  </view>
+</view> 

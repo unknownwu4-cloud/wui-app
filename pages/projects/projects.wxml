@@ -1,0 +1,13 @@
+<view class="container">
+  <view class="page-title">优秀项目展示</view>
+  
+  <view class="project-list">
+    <view class="project-item" wx:for="{{projectinfoList}}" wx:key="id" bindtap="previewImage" data-src="{{item.coverimage}}">
+      <image class="project-image" src="{{item.coverimage}}" mode="aspectFill"></image>
+      <view class="project-info">
+        <view class="project-title">{{item.title}}</view>
+        <view class="project-desc">{{item.description}}</view>
+      </view>
+    </view>
+  </view>
+</view> 

@@ -1,0 +1,123 @@
+/* 主页容器 - 根据实际图片效果重新设计 */
+.container {
+  background-color: #ffffff;
+  border-left: 8rpx solid #f5a623; /* 橙色左边框，匹配图片效果 */
+  min-height: 100vh;
+  padding: 0; /* 移除默认padding，让横幅可以延伸到边缘 */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 轮播图样式 */
+.home-swiper {
+  width: 100%;
+  height: 400rpx; /* 200px = 400rpx */
+  margin-bottom: 20rpx;
+}
+
+.swiper-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 主页横幅 - 确保文字正确显示 */
+.home-banner {
+  position: relative; /* 重要：为绝对定位的文字提供参考 */
+  margin: 0 0 30rpx 0;
+  overflow: hidden;
+  width: 100%;
+  height: 300rpx; /* 明确设置容器高度 */
+}
+
+.banner-image {
+  display: block;
+  width: 100%;
+  height: 100%; /* 填满容器 */
+  object-fit: cover;
+  position: relative;
+  z-index: 1; /* 确保图片在文字下方 */
+}
+
+.banner-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5); /* 增加遮罩透明度 */
+  color: #ffffff; /* 确保文字是白色 */
+  text-align: center;
+  padding: 0 30rpx;
+  z-index: 2; /* 确保文字在图片上方 */
+}
+
+.banner-title {
+  font-size: 44rpx; /* 增大字体确保可见 */
+  margin: 0 0 20rpx;
+  text-shadow: 2rpx 2rpx 8rpx rgba(0, 0, 0, 0.8); /* 增强文字阴影 */
+  font-weight: bold;
+  color: #ffffff; /* 明确设置白色 */
+  line-height: 1.2;
+}
+
+.banner-subtitle {
+  font-size: 30rpx; /* 增大字体确保可见 */
+  margin: 0;
+  text-shadow: 2rpx 2rpx 6rpx rgba(0, 0, 0, 0.8); /* 增强文字阴影 */
+  font-weight: normal;
+  color: #ffffff; /* 明确设置白色 */
+  line-height: 1.4;
+}
+
+/* 主页内容区域 - 根据图片效果重新设计 */
+.home-content {
+  padding: 30rpx; /* 添加内边距 */
+  display: flex;
+  flex-direction: column;
+  gap: 30rpx; /* 减少间距，匹配图片效果 */
+}
+
+/* 功能卡片 - 根据图片效果重新设计 */
+.feature-item {
+  background-color: white;
+  padding: 30rpx; /* 减少内边距 */
+  border-radius: 16rpx; /* 8px = 16rpx */
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.08); /* 更轻的阴影 */
+  text-align: center;
+  transition: transform 0.3s ease;
+  border: 1rpx solid #f0f0f0; /* 添加淡边框 */
+}
+
+.feature-item:active {
+  transform: translateY(-6rpx); /* 减少移动距离 */
+  box-shadow: 0 6rpx 16rpx rgba(0, 0, 0, 0.12);
+}
+
+/* 功能图标 - 根据图片效果调整 */
+.feature-icon {
+  display: block;
+  width: 80rpx; /* 减小图标尺寸 */
+  height: 80rpx;
+  margin: 0 auto 20rpx; /* 居中并减少底部间距 */
+}
+
+/* 功能标题 - 根据图片效果调整 */
+.feature-title {
+  color: #2c3e50;
+  margin: 0 0 15rpx; /* 减少底部间距 */
+  font-size: 30rpx; /* 稍微减小字体 */
+  font-weight: 600; /* 增加字重 */
+}
+
+/* 功能描述 - 根据图片效果调整 */
+.feature-desc {
+  color: #666666; /* 调整颜色更接近图片效果 */
+  margin: 0;
+  font-size: 26rpx; /* 减小字体 */
+  line-height: 1.5;
+}

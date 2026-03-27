@@ -2,25 +2,25 @@
 App({
   onLaunch: function () {
     wx.cloud.init({
-      env: 'tcb1-3gtxsp3a59f104cb',
+      env: 'cloud1-6g6fb3tga9594c0b', // 从云开发管理界面中复制环境ID
       traceUser: true
     })
-
-    // 展示本地存储能力
-    var logs = wx.getStorageSync('logs') || [];
-    logs.unshift(Date.now());
-    wx.setStorageSync('logs', logs);
-    console.log(logs.length);
-
+    
+    // 如果之前访问过就跳过splash
+    /*
     if (logs.length > 1) {
       wx.switchTab({
         url: '../../pages/index/index',
       })
     } else {
-      wx.redirectTo({
-        url: '../../pages/splash/splash',
-      })
+    */
+   // 进入Splash页
+    wx.redirectTo({
+      url: '../../pages/splash/splash',
+    })
+    /*
     }
+    */
 
     // 登录
     wx.login({
@@ -49,6 +49,10 @@ App({
       }
     })
   },
+  globalData: {
+
+  },
+  // 整个小程序的全局变量。
   globalData: {
     userInfo: null,
     viewTitle: '',

@@ -1,0 +1,141 @@
+/* 页面容器 - 匹配jQuery Mobile的ui-content */
+.container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 30rpx; /* 15px = 30rpx，匹配jQuery Mobile */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 个人信息容器 - 优化空间利用 */
+.profile-container {
+  background-color: white;
+  border-radius: 20rpx; /* 10px = 20rpx，匹配HTML */
+  box-shadow: 0 10rpx 30rpx rgba(0, 0, 0, 0.1); /* 匹配HTML的阴影 */
+  overflow: hidden;
+  width: 100%; /* 确保容器占满宽度 */
+  margin-bottom: 30rpx; /* 添加底部间距 */
+}
+
+/* 个人头部 */
+.profile-header {
+  background-color: #4a90e2;
+  padding: 60rpx 40rpx; /* 30px 20px = 60rpx 40rpx */
+  text-align: center;
+  color: white;
+}
+
+.profile-avatar {
+  width: 280rpx; /* 增大头像尺寸，提高空间利用 */
+  height: 280rpx;
+  border-radius: 50%;
+  border: 10rpx solid white; /* 5px = 10rpx */
+  margin-bottom: 30rpx; /* 15px = 30rpx */
+  object-fit: cover;
+}
+
+.profile-name {
+  margin: 0 0 10rpx; /* 0 0 5px = 0 0 10rpx */
+  font-size: 48rpx; /* 24px = 48rpx */
+}
+
+.profile-title {
+  margin: 0;
+  font-size: 32rpx; /* 16px = 32rpx */
+  opacity: 0.8;
+}
+
+/* 个人信息 */
+.profile-info {
+  padding: 40rpx; /* 20px = 40rpx */
+  border-bottom: 2rpx solid #eeeeee; /* 1px = 2rpx */
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30rpx; /* 15px = 30rpx */
+}
+
+.info-item:last-child {
+  margin-bottom: 0;
+}
+
+.info-icon {
+  width: 100rpx; /* 增大图标尺寸，提高视觉占用 */
+  height: 100rpx;
+  border-radius: 50%;
+  margin-right: 30rpx; /* 15px = 30rpx */
+  background-color: rgba(244, 67, 54, 0.1);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 50rpx; /* 相应增大图标内容 */
+  flex-shrink: 0; /* 防止图标被压缩 */
+}
+
+.info-item text {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 32rpx; /* 增大字体，提高可读性 */
+  flex: 1; /* 占据剩余空间 */
+}
+
+/* 个人格言 */
+.profile-motto {
+  padding: 40rpx; /* 20px = 40rpx */
+  border-bottom: 2rpx solid #eeeeee; /* 1px = 2rpx */
+}
+
+.motto-title {
+  color: #36a2f4;
+  margin: 0 0 30rpx; /* 0 0 15px = 0 0 30rpx */
+  font-size: 32rpx; /* h3默认大小 */
+}
+
+.motto-content {
+  margin: 0;
+  padding: 20rpx 40rpx; /* 10px 20px = 20rpx 40rpx */
+  font-style: italic;
+  border-left: 6rpx solid #369ef4; /* 3px = 6rpx */
+  background-color: rgba(244, 67, 54, 0.05);
+  font-size: 28rpx; /* 14px = 28rpx */
+}
+
+/* 技能专长 */
+.profile-skills {
+  padding: 40rpx; /* 20px = 40rpx */
+}
+
+.skills-title {
+  color: #36aef4;
+  margin: 0 0 30rpx; /* 0 0 15px = 0 0 30rpx */
+  font-size: 32rpx; /* h3默认大小 */
+}
+
+.skill-item {
+  margin-bottom: 30rpx; /* 15px = 30rpx */
+}
+
+.skill-item:last-child {
+  margin-bottom: 0;
+}
+
+.skill-name {
+  display: block;
+  margin-bottom: 10rpx; /* 5px = 10rpx */
+  color: #2c3e50;
+  font-size: 28rpx; /* 14px = 28rpx */
+}
+
+.skill-bar {
+  height: 20rpx; /* 10px = 20rpx */
+  background-color: #e9ecef;
+  border-radius: 10rpx; /* 5px = 10rpx */
+  overflow: hidden;
+}
+
+.skill-level {
+  height: 100%;
+  background-color: #4a90e2;
+  border-radius: 10rpx; /* 5px = 10rpx */
+}

@@ -1,0 +1,88 @@
+/* 视频页面容器 - 最大化空间利用 */
+.container {
+  background-color: #ffffff; /* 白色背景 */
+  border-left: 8rpx solid #50c878; /* 绿色左边框，匹配图片 */
+  min-height: 100vh;
+  padding: 20rpx; /* 减少padding，增加内容空间 */
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 页面标题 - 减少间距 */
+.page-title {
+  text-align: center;
+  margin-bottom: 30rpx; /* 减少底部间距 */
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 36rpx;
+  position: relative;
+  padding-bottom: 24rpx;
+  flex-shrink: 0; /* 防止标题被压缩 */
+}
+
+.page-title::after {
+  content: '';
+  position: absolute;
+  width: 100rpx;
+  height: 6rpx;
+  background-color: #50c878; /* 绿色下划线，匹配图片 */
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 视频列表 - 最大化宽度利用 */
+.video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx; /* 减少间距，增加内容空间 */
+  flex: 1; /* 占据剩余空间 */
+  width: 100%; /* 确保占满宽度 */
+}
+
+/* 视频项容器 - 最大化空间利用 */
+.video-item {
+  background-color: #ffffff;
+  border-radius: 16rpx; /* 8px = 16rpx */
+  padding: 30rpx; /* 适中的内边距 */
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.08); /* 更轻的阴影 */
+  border: 1rpx solid #f0f0f0; /* 添加淡边框 */
+  margin: 0; /* 确保没有额外margin */
+  width: calc(100% - 0rpx); /* 占满可用宽度 */
+  box-sizing: border-box; /* 包含padding在宽度内 */
+  min-height: 500rpx; /* 设置最小高度，确保充分利用空间 */
+}
+
+/* 视频标题 - 优化显示 */
+.video-title {
+  font-size: 36rpx; /* 增大字体，提高视觉占用 */
+  font-weight: 600;
+  color: #4a90e2; /* 蓝色标题，匹配图片 */
+  margin: 0 0 20rpx 0; /* 适当增加底部间距 */
+  text-align: left;
+  width: 100%; /* 确保标题占满宽度 */
+}
+
+/* 视频播放器 - 最大化空间利用 */
+.video-player {
+  width: 100%;
+  height: 450rpx; /* 进一步增大高度，最大化视觉占用 */
+  border-radius: 12rpx; /* 6px = 12rpx */
+  margin-bottom: 20rpx; /* 适当增加底部间距 */
+  background-color: #000000; /* 黑色背景 */
+  box-sizing: border-box; /* 确保尺寸计算正确 */
+  display: block; /* 确保正确显示 */
+}
+
+/* 视频描述 - 优化显示 */
+.video-desc {
+  font-size: 30rpx; /* 增大字体，提高可读性 */
+  color: #666666;
+  line-height: 1.6; /* 适当增加行高 */
+  font-style: italic;
+  margin: 0;
+  text-align: left;
+  width: 100%; /* 确保描述占满宽度 */
+}

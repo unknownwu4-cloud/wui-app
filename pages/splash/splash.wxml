@@ -1,9 +1,7 @@
 <!--pages/splash/splash.wxml-->
-<swiper indicator-dots="true">
-  <block wx:for="{{imgs}}" wx:for-index="index"  wx:key="*this">
-    <swiper-item class="swiper-items">
-      <image class="swiper-image" src="{{item}}"></image>
-      <button class="button-img" bindtap="start" wx:if="{{index == imgs.length - 1}}">立即体验</button>
-    </swiper-item>
-  </block>
-</swiper>
+<view class="splash-container">
+  <image class="splash-bg" src="/image/splash.png" mode="aspectFill"></image>
+  <view class="splash-content">
+    <button class="skip-btn" bindtap="skipSplash">跳过 {{countdown}}s</button>
+  </view>
+</view>

@@ -1,0 +1,37 @@
+<view class="container">
+  <view class="page-title">项目视频演示</view>
+
+  <view class="video-list">
+    <view class="video-item" wx:for="{{videos}}" wx:key="id">
+      <view class="video-title">{{item.title}}</view>
+      <video
+        class="video-player"
+        src="{{item.videoURL}}"
+        controls="{{true}}"
+        show-center-play-btn="{{true}}"
+        enable-progress-gesture="{{true}}"
+        show-fullscreen-btn="{{true}}"
+        show-play-btn="{{true}}"
+        show-progress="{{true}}"
+        object-fit="cover"
+        autoplay="{{false}}"
+        loop="{{false}}"
+        muted="{{false}}"
+        initial-time="0"
+        direction="0"
+        show-mute-btn="{{true}}"
+        enable-play-gesture="{{true}}"
+        show-screen-lock-button="{{true}}"
+        bindplay="onVideoPlay"
+        bindpause="onVideoPause"
+        bindended="onVideoEnded"
+        binderror="onVideoError"
+        bindloadstart="onVideoLoadStart"
+        bindloadeddata="onVideoLoaded"
+        bindwaiting="onVideoWaiting"
+        bindtimeupdate="onVideoTimeUpdate"
+      ></video>
+      <view class="video-desc">{{item.description}}</view>
+    </view>
+  </view>
+</view>

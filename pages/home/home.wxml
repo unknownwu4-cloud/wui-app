@@ -1,0 +1,38 @@
+<view class="container">
+  <!-- 轮播图 - 从云数据库加载 -->
+  <swiper class="home-swiper" indicator-dots="{{true}}" autoplay="{{true}}" interval="3000" duration="500">
+    <swiper-item wx:for="{{swiperImages}}" wx:key="title">
+      <image src="{{item.imageURL}}" mode="aspectFill" class="swiper-image"></image>
+    </swiper-item>
+  </swiper>
+
+  <!-- 主页横幅 - 精确匹配HTML的home-banner结构 -->
+  <view class="home-banner">
+    <image class="banner-image" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/工作.png" mode="aspectFill"></image>
+    <view class="banner-text">
+      <view class="banner-title">欢迎来到我的作品集</view>
+      <view class="banner-subtitle">探索我的项目世界，了解我的开发历程</view>
+    </view>
+  </view>
+
+  <!-- 主页内容 - 精确匹配HTML的home-content结构 -->
+  <view class="home-content">
+    <view class="feature-item" bindtap="navigateToProjects">
+      <image class="feature-icon" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/项目.png"></image>
+      <view class="feature-title">精选项目</view>
+      <view class="feature-desc">查看我参与开发的优秀项目作品</view>
+    </view>
+
+    <view class="feature-item" bindtap="navigateToVideos">
+      <image class="feature-icon" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/视频.png"></image>
+      <view class="feature-title">项目视频</view>
+      <view class="feature-desc">观看项目演示视频，了解功能细节</view>
+    </view>
+
+    <view class="feature-item" bindtap="navigateToExperience">
+      <image class="feature-icon" src="cloud://cloud1-6g6fb3tga9594c0b.636c-cloud1-6g6fb3tga9594c0b-1358987786/经验.png"></image>
+      <view class="feature-title">实践经历</view>
+      <view class="feature-desc">我的学习和工作经历分享</view>
+    </view>
+  </view>
+</view>

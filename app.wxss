@@ -2,27 +2,150 @@
 @import 'weui.wxss';
 
 .container {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  padding: 20rpx 0;
-  box-sizing: border-box;
-  background-image: url('https://www.et.ynu.edu.cn/appdd/uploads/20030929/8/mybackground.jpg');
+    /*min-height: 100vh;*/
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20rpx 0;
+    box-sizing: border-box;
 }
 
-.page {
-  background-image: url('https://www.et.ynu.edu.cn/appdd/uploads/20030929/8/mybackground.jpg');
+page {
+    align-items: center;
+    justify-content: space-between;
+    /*padding: 20rpx 0;*/
+    background: #99ffa1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-image: url("https://6c62-lbz130-3g6iqncy3929249b-1343067728.tcb.qcloud.la/mybackground.jpg");
+    background-size: auto 100%;
+    background-repeat: repeat;
+    width: 100%;
+    background-color: #f8f9fa;
+    font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica,
+        Segoe UI, Arial, Roboto, 'PingFang SC', 'miui', 'Hiragino Sans GB', 'Microsoft Yahei',
+        sans-serif;
 }
 
-.background {
-  position: fixed;
-  left: 0;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  /*text-align: center;*/
-  /*background: #f5f5f5;*/
-  background-image: url('https://www.et.ynu.edu.cn/appdd/uploads/20030929/8/mybackground.jpg');
+.img {
+    width: 100%;
+}
+
+/* 通用容器样式 - 匹配jQuery Mobile的ui-content默认15px padding */
+.container {
+    padding: 30rpx; /* 15px = 30rpx，匹配jQuery Mobile的ui-content */
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* 页面标题样式 */
+.page-title {
+    text-align: center;
+    margin-bottom: 50rpx;
+    color: #2c3e50;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 24rpx;
+}
+
+.page-title::after {
+    content: '';
+    position: absolute;
+    width: 100rpx;
+    height: 6rpx;
+    background-color: #4a90e2;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 卡片样式 - 匹配HTML的项目卡片样式 */
+.card {
+    background-color: #ffffff;
+    border-radius: 16rpx; /* 8px = 16rpx，匹配HTML的border-radius */
+    padding: 0; /* 卡片本身不加padding，内容区域单独设置 */
+    margin-bottom: 50rpx; /* 25px = 50rpx，匹配HTML的gap */
+    box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.1); /* 匹配HTML的阴影 */
+    overflow: hidden;
+}
+
+/* 按钮样式 */
+.btn {
+    background-color: #4a90e2;
+    color: #ffffff;
+    border-radius: 8rpx;
+    padding: 20rpx 40rpx;
+    font-size: 28rpx;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn:active {
+    background-color: #357abd;
+}
+
+/* 图片样式 */
+.img-responsive {
+    width: 100%;
+    height: auto;
+    border-radius: 8rpx;
+}
+
+/* 文本样式 */
+.text-primary {
+    color: #4a90e2;
+}
+
+.text-secondary {
+    color: #666666;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* 间距工具类 */
+.mt-20 { margin-top: 20rpx; }
+.mb-20 { margin-bottom: 20rpx; }
+.ml-20 { margin-left: 20rpx; }
+.mr-20 { margin-right: 20rpx; }
+.p-20 { padding: 20rpx; }
+
+/* 弹性布局工具类 */
+.flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-center {
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-between {
+    justify-content: space-between;
+}
+
+.flex-around {
+    justify-content: space-around;
+}
+
+/* 动画类 */
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
 }
